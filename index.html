@@ -1,0 +1,139 @@
+<!-- =========================
+  COSMIC PRESS-KIT  Nopowder
+  Canva HTML-embed  (9 slides)
+  ========================== -->
+
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap');
+
+  :root{
+    --deep-purple:#1a0d3a;
+    --mid-purple:#4b2cfa;
+    --glow:#c0b2ff;
+    --star-white:#ffffff;
+  }
+
+  *{box-sizing:border-box;margin:0;padding:0;font-family:'Inter',sans-serif;color:var(--star-white);}
+  section{
+    width:100%;
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:4rem 8vw;
+    position:relative;
+    overflow:hidden;
+    background:radial-gradient(ellipse at center, var(--deep-purple) 0%, #000 100%);
+  }
+  section::before{  /* stars */
+    content:"";
+    position:absolute;
+    inset:0;
+    background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100%25' height='100%25'%3E%3Cfilter id='stars'%3E%3CfeTurbulence baseFrequency='.8' numOctaves='4' seed='3'/%3E%3CfeColorMatrix values='0 0 0 0 .58 0 0 0 0 .47 0 0 0 0 1 .4 0 .8 0 1'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23stars)' opacity='.35'/%3E%3C/svg%3E");
+    z-index:0;
+  }
+  h1{font-size:clamp(2.8rem, 6vw, 5rem);letter-spacing:.1em;text-shadow:0 0 15px var(--glow);}
+  h2{font-size:clamp(1.6rem, 4vw, 2.4rem);margin-bottom:1.2em;text-shadow:0 0 8px var(--glow);}
+  p,li,td{font-size:clamp(.9rem, 2vw, 1.1rem);line-height:1.6;}
+  table{width:100%;max-width:800px;border-collapse:collapse;margin-top:1rem;}
+  th,td{padding:.6em 1em;border:1px solid var(--mid-purple);}
+  th{background:rgba(75,44,250,.25);}
+  .icon{font-size:1.4em;margin-right:.4em;filter:drop-shadow(0 0 4px var(--glow));}
+  .fade{animation:fadeIn 1.2s ease forwards;}
+  @keyframes fadeIn{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+</style>
+
+<!-- Slide 1  Cover -->
+<section class="fade">
+  <h1>Nopowder</h1>
+  <h2>Космический голос. Пробуждающая музыка в помощь жизни</h2>
+</section>
+
+<!-- Slide 2  About -->
+<section class="fade">
+  <h2>О группе</h2>
+  <p><span class="icon">🌌</span>Состав: вокал (Анна Брусинская), плейбек и гитара</p>
+  <p><span class="icon">🎸</span>Стиль: нео-рок — сочетание акустики, электроники и этно</p>
+  <p><span class="icon">💫</span>Миссия: музыка-терапия, песни-помощники в кризисные моменты</p>
+</section>
+
+<!-- Slide 3  Audience -->
+<section class="fade">
+  <h2>Целевая аудитория</h2>
+  <p><strong>22-38 лет</strong> (ядро), 16-45 (расширенный охват)</p>
+  <ul style="text-align:left;max-width:600px;margin-top:1rem">
+    <li>студенты и молодые специалисты IT / дизайна / гуманитариев</li>
+    <li>военные и семьи, люди в поиске смысла</li>
+  </ul>
+  <p style="margin-top:1.2rem">Ценности: искренность, духовность, эстетика, поддержка</p>
+</section>
+
+<!-- Slide 4  Formats -->
+<section class="fade">
+  <h2>Форматы выступлений</h2>
+  <table>
+    <tr><th>🎸 Полный звук</th><th>🎶 Акустика</th></tr>
+    <tr><td>10 песен (~50 мин)</td><td>~40 мин</td></tr>
+    <tr><td>7 песен (~35-40 мин)</td><td>~25-30 мин</td></tr>
+    <tr><td>5 песен (~25 мин)</td><td>~15-20 мин</td></tr>
+    <tr><td>2 песни (~10 мин)</td><td>~5-8 мин</td></tr>
+  </table>
+  <p style="margin-top:1.2rem">Авторские песни с приглашённой группой + спикерство Анны (40-60 мин)</p>
+</section>
+
+<!-- Slide 5  Price -->
+<section class="fade">
+  <h2>Прайс-лист, ₽</h2>
+  <table>
+    <tr><th>Формат</th><th>Цена</th></tr>
+    <tr><td>Полный звук 10 песен</td><td>65 000 – 100 000</td></tr>
+    <tr><td>Полный звук 7 песен</td><td>45 000 – 70 000</td></tr>
+    <tr><td>Полный звук 5 песен</td><td>35 000 – 55 000</td></tr>
+    <tr><td>Welcome 2-3 песни</td><td>20 000 – 30 000</td></tr>
+    <tr><td>Акустика 10 песен</td><td>45 000 – 70 000</td></tr>
+    <tr><td>Акустика 5 песен</td><td>38 000</td></tr>
+    <tr><td>Авторские 10 песен</td><td>70 000</td></tr>
+    <tr><td>Спикерство Анны</td><td>25 000</td></tr>
+  </table>
+  <p style="font-size:.85rem;margin-top:.8rem">+10 % налоги. Доп.: звук, свет, логистика, проживание, питание</p>
+</section>
+
+<!-- Slide 6  Terms -->
+<section class="fade">
+  <h2>Дополнительные условия</h2>
+  <ul style="text-align:left;max-width:600px">
+    <li>Предоплата 50 %, договор обязателен</li>
+    <li>Техрайдер предоставляется отдельно</li>
+    <li>Саундчек и монтаж входят в стоимость</li>
+    <li>Репетиции с приглашёнными музыкантами — отдельно</li>
+  </ul>
+</section>
+
+<!-- Slide 7  Cases -->
+<section class="fade">
+  <h2>Кейсы и достижения</h2>
+  <ul style="text-align:left;max-width:700px">
+    <li><span class="icon">💫</span>Академия Ольги Кормухиной и Алексея Белова</li>
+    <li><span class="icon">💫</span>Гранты «Родники-2024», «Солдатский конверт-2023»</li>
+    <li><span class="icon">💫</span>Коллаборация «Убунту» (русско-африканский гимн)</li>
+    <li><span class="icon">💫</span>Площадки: фестивали, храмы, клубы, бизнес-форумы</li>
+  </ul>
+</section>
+
+<!-- Slide 8  Contacts -->
+<section class="fade">
+  <h2>Контакты</h2>
+  <p>📧 azza88@yandex.ru &nbsp;|&nbsp; maxim24776@yandex.ru</p>
+  <p>📞 +7 953 353 47 81 &nbsp;|&nbsp; +7 921 552 15 93</p>
+  <p>🌐 nopowder.space</p>
+</section>
+
+<!-- Slide 9  Final -->
+<section class="fade">
+  <p style="max-width:800px;font-size:clamp(1.2rem, 3vw, 1.6rem)">
+    «Nopowder — это музыка, которая звучит как голос твоей души. Без пудры. Без фальши. Сквозь космос, боль и свет»
+  </p>
+  <h1 style="margin-top:2rem">Слушай и взлетай</h1>
+</section>
